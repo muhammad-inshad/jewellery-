@@ -6,6 +6,7 @@ import PromoBanner from './components/PromoBanner';
 import Testimonials from './components/Testimonials';
 import Gallery from './components/Gallery';
 import Footer from './components/Footer';
+import FAQ from "./components/FAQ";
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
         <PromoBanner />
         <Testimonials />
         <Gallery />
+        <FAQ />
       </main>
       <Footer />
     </div>
