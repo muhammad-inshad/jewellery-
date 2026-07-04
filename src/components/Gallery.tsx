@@ -17,7 +17,7 @@ export default function Gallery() {
       <div className="flex flex-nowrap overflow-x-auto gap-4 snap-x snap-mandatory pb-4 hide-scrollbar">
         {images.map((src, i) => (
           <div key={i} className="flex-none w-64 md:w-80 aspect-square snap-center group cursor-pointer relative">
-            <img src={src} alt="Gallery item" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+            <img src={src} alt="Aura Jewellery gold and diamond collection" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
             <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
               <span className="text-white font-sans text-sm tracking-widest uppercase border-b border-white pb-1">Shop Look</span>
             </div>
